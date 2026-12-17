@@ -1,0 +1,6 @@
+{
+  "name": "Lufash AI",
+  "description": "Cinematic AI video generation studio with text-to-video, image-to-video, frame interpolation, and character reference consistency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

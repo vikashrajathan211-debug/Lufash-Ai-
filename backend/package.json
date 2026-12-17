@@ -1,0 +1,15 @@
+{
+  "name": "lufash-video-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modular backend foundation for the Lufash 1.0 AI video generation engine.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/backend.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
